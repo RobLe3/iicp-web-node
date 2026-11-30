@@ -80,6 +80,11 @@ The bounded Chromium, Firefox and WebKit compatibility matrix is documented in
 [`docs/BROWSER_COMPATIBILITY.md`](docs/BROWSER_COMPATIBILITY.md). WebGPU support
 is reported separately from IICP consumer and cryptographic compatibility.
 
+The [24 August 2026 result](evidence/browser-compatibility-v1.json) records passes
+for version `0.2.6` in all three headless engines. The tests exercised cancellation
+but did not contact a relay or suspend a tab. This browser package was not one
+of the six components in the [frozen integration campaign](https://github.com/RobLe3/iicp-qualification/blob/2741222c39e9b6574ac758287a52e662f47819d5/reports/FINAL-QUALIFICATION-SUMMARY.md).
+
 Startup is intentionally ticketed: the provider registers, requests a short-lived relay
 bind ticket scoped to its worker and selected relay, and presents that ticket when it binds.
 Authentication or validation failures stop serving and clean up the temporary directory
